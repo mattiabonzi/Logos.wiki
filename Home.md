@@ -9,6 +9,7 @@ Deployment Diagram???
 eclipse, MySql Workbench ???
 ### Struttura dei dati:
 E/R e modello dei dati:???
+
 [Descrizione attributi](descrizione_attributi)
 ### Linguaggi utilizzato: 
 * Java
