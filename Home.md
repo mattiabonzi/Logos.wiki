@@ -10,7 +10,7 @@ eclipse, MySql Workbench ???
 ### Struttura dei dati:
 E/R e modello dei dati:???
 
-[Descrizione attributi](descrizione_attributi)
+[Descrizione attributi](https://www.evernote.com/shard/s559/sh/284d91ae-5278-449f-9bbe-61771fa4d48a/785312ce87f0e664)
 ### Linguaggi utilizzato: 
 * Java
 * SQL
